@@ -1,0 +1,5 @@
+/home/ricky/mining-project/miner-verus/build/CMakeFiles/miner.dir
+/home/ricky/mining-project/miner-verus/build/CMakeFiles/package.dir
+/home/ricky/mining-project/miner-verus/build/CMakeFiles/package_source.dir
+/home/ricky/mining-project/miner-verus/build/CMakeFiles/edit_cache.dir
+/home/ricky/mining-project/miner-verus/build/CMakeFiles/rebuild_cache.dir

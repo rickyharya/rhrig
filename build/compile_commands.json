@@ -1,0 +1,56 @@
+[
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/c++ -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/main.cpp.o -c /home/ricky/mining-project/miner-verus/main.cpp",
+  "file": "/home/ricky/mining-project/miner-verus/main.cpp",
+  "output": "CMakeFiles/miner.dir/main.cpp.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/c++ -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/miner_data.cpp.o -c /home/ricky/mining-project/miner-verus/miner_data.cpp",
+  "file": "/home/ricky/mining-project/miner-verus/miner_data.cpp",
+  "output": "CMakeFiles/miner.dir/miner_data.cpp.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/c++ -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/verus/verusscan.cpp.o -c /home/ricky/mining-project/miner-verus/verus/verusscan.cpp",
+  "file": "/home/ricky/mining-project/miner-verus/verus/verusscan.cpp",
+  "output": "CMakeFiles/miner.dir/verus/verusscan.cpp.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/c++ -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/verus/verus_clhash.cpp.o -c /home/ricky/mining-project/miner-verus/verus/verus_clhash.cpp",
+  "file": "/home/ricky/mining-project/miner-verus/verus/verus_clhash.cpp",
+  "output": "CMakeFiles/miner.dir/verus/verus_clhash.cpp.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/c++ -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/verus/utilstrencodings.cpp.o -c /home/ricky/mining-project/miner-verus/verus/utilstrencodings.cpp",
+  "file": "/home/ricky/mining-project/miner-verus/verus/utilstrencodings.cpp",
+  "output": "CMakeFiles/miner.dir/verus/utilstrencodings.cpp.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/c++ -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/verus/uint256.cpp.o -c /home/ricky/mining-project/miner-verus/verus/uint256.cpp",
+  "file": "/home/ricky/mining-project/miner-verus/verus/uint256.cpp",
+  "output": "CMakeFiles/miner.dir/verus/uint256.cpp.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/cc -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/verus/haraka.c.o -c /home/ricky/mining-project/miner-verus/verus/haraka.c",
+  "file": "/home/ricky/mining-project/miner-verus/verus/haraka.c",
+  "output": "CMakeFiles/miner.dir/verus/haraka.c.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/cc -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/verus/haraka_portable.c.o -c /home/ricky/mining-project/miner-verus/verus/haraka_portable.c",
+  "file": "/home/ricky/mining-project/miner-verus/verus/haraka_portable.c",
+  "output": "CMakeFiles/miner.dir/verus/haraka_portable.c.o"
+},
+{
+  "directory": "/home/ricky/mining-project/miner-verus/build",
+  "command": "/usr/bin/c++ -DSIMDJSON_THREADS_ENABLED=1 -I/home/ricky/mining-project/miner-verus  -maes -mpclmul -msse4.1 -msse4.2 -march=native -g -o CMakeFiles/miner.dir/pool_data.cpp.o -c /home/ricky/mining-project/miner-verus/pool_data.cpp",
+  "file": "/home/ricky/mining-project/miner-verus/pool_data.cpp",
+  "output": "CMakeFiles/miner.dir/pool_data.cpp.o"
+}
+]
